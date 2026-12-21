@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi there, I'm Faleke Michael 👋
 
-<!--
-**Miketopex/Miketopex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Cloud & DevOps Engineer focused on automating infrastructure, containerizing multi-tier applications, and deploying secure, resilient workloads on AWS.
 
-Here are some ideas to get you started:
+🛠️ Core Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Cloud Platforms: AWS (VPC, EC2, IAM, S3, Security Groups, Subnets)
+• Infrastructure as Code (IaC): Terraform
+• Containers & Orchestration: Docker, Docker Compose, Kubernetes
+• Web Servers & Reverse Proxies: Nginx
+• CI/CD & Version Control: Git, GitHub Actions
+• OS & Scripting: Linux (Ubuntu), Bash, Python
+
+🚀 Featured Infrastructure Projects
+
+• techcrush_bankapp: Provisioned a secure, multi-tier banking application on AWS using Terraform (custom VPC and hardened Security Groups) with Dockerized Frontend, Backend, and Nginx services running as non-root containers.
+• VOTING-APP: Deployed a 4-service microservices voting architecture behind a reverse proxy, decoupling vote ingestion from background queue/worker processing for high responsiveness.
+
+📫 Connect With Me
+
+• LinkedIn: [[Add your LinkedIn URL here](https://www.linkedin.com/in/michael-faleke-b34036251/)]
+• Email: [mikguitarc@gmail.com]
