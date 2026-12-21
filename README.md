@@ -18,5 +18,5 @@ I'm a Cloud & DevOps Engineer focused on automating infrastructure, containerizi
 
 📫 Connect With Me
 
-• LinkedIn: [[Add your LinkedIn URL here](https://www.linkedin.com/in/michael-faleke-b34036251/)]
+• LinkedIn: [https://www.linkedin.com/in/michael-faleke-b34036251/]
 • Email: [mikguitarc@gmail.com]
